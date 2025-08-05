@@ -1,0 +1,233 @@
+*{
+    margin:0;
+    padding:0;
+} 
+.container{
+    padding:20px 0;
+    /* background:teal; */
+    margin:0 auto;
+    width:1140px;
+}
+ul,ol{
+    list-style-type: none;
+}
+a{
+    text-decoration: none;
+    display:inline-block;
+}
+#header{
+    padding: 30px 0;
+    /* background:blue; */
+    /* position:fixed;
+    top:0;
+    left:0; */
+    width:100%;
+}
+.logomenu{
+    width:100%;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    display: flex;
+    align-items: center;
+
+}
+.menu ul li a{
+    color:#474747;
+    font-size: 20px;
+    font-weight:400;
+    margin:0 20px;
+}
+.button{
+    padding:10px 20px;
+    background:#5956E8;
+    color:white;
+    border-radius:10px;
+}
+
+/* banner statrt */
+.bannerFlex{
+    display:flex;
+    justify-content: space-between;
+}
+#bannerPart{
+    padding-top:315px;
+    padding-bottom:180px;
+    background:url(../images/Background.png);
+    background-repeat: no-repeat;
+    background-position:center;
+    background-size:cover;
+}
+
+.bannerText h1{
+    font-size:65px;
+    font-weight:800px;
+    color:#FFFEFE;
+    padding-top:30px;
+    padding-bottom:35px;
+    width:501px;
+}
+.bannerText p{
+    font-size:18px;
+    font-weight:400;
+    color:#FFFEFE;
+    line-height:30px;
+    width:542px;
+}
+.bannerText a{
+    padding:15px 20px;
+    background:#FFFEFE;
+    color:#181818;
+    border-radius:5px;
+    margin-right:10px;
+    border:2px solid #5956E8;
+    transition:.7s;
+}
+.bannerText a:hover{
+    background:transparent;
+    color:#181818;
+    /* border: 2px solid #FD6E0A; */
+}
+/* banner end */
+/* service start */
+#servicePart{
+    padding-bottom:140px;
+}
+.serviceHead{
+    text-align:center;
+}
+.serviceHead h3{
+    font-size:35px;
+    font-weight:700px;
+    color:#181818;
+    padding-bottom:20px;
+}
+.serviceHead p{
+    font-size: 18px;
+    font-weight:400;
+    color:#757575;
+    line-height:30px;
+    padding: 0 125px;
+}
+.serviceItemFlex{
+    display:flex;
+    margin-top:20px;
+    justify-content: space-between;
+}
+.serviceItem{
+    width:30%;
+    padding:40px;
+    box-shadow: 2px 2px 19px 0px rgba(0,0,0,0.75);
+    -webkit-box-shadow: 2px 2px 19px 0px rgba(0,0,0,0.75);
+    -moz-box-shadow: 2px 2px 19px 0px rgba(0,0,0,0.75);
+    /* margin-right:10px; */
+    box-sizing: border-box;
+    margin-top:20px;
+}
+.serviceItem h3{
+    font-size:20px;
+    font-weight:700px;
+    color:#181818;
+    padding:20px 0;
+
+}
+.serviceItem p{
+    font-size: 16px;
+    font-weight:400;
+    color:#757575;
+    line-height:28px;
+
+}
+/* service end */
+/* portfolio start */
+.portfolioHead{
+    text-align:center;
+}
+.portfolioHead h3{
+    font-size:35px;
+    font-weight:700px;
+    color:#181818;
+    padding-bottom:20px;
+}
+.portfolioHead p{
+    font-size: 18px;
+    font-weight:400;
+    color:#757575;
+    line-height:30px;
+    padding: 0 308px;
+}
+.portfolioItemFlex{
+    display:flex;
+    justify-content: space-between;
+}
+.portfolioItem{
+    width:20%;
+    margin:10px;
+}
+/* .porfolioItem h3{
+    font-size: 20px;
+    color:black;
+} */
+/* portfolio end */
+/* expert team start */
+.teamHead{
+    text-align:center;
+}
+.teamHead h3{
+    font-size:35px;
+    font-weight:700px;
+    color:#181818;
+    padding-bottom:20px;
+
+}
+.teamHead p{
+    font-size: 18px;
+    font-weight:400;
+    color:#757575;
+    line-height:30px;
+
+}
+.teamFlex{
+    display: flex;
+    justify-content: space-between;
+    
+
+}
+.teamitem{
+    width:33%;
+    margin:10px;
+}
+/* expert team end */
+/* footer start */
+.footerPart{
+    padding:150px 0;
+    background: rgb(173, 184, 255);
+}
+.footerFlex{
+    display:flex;
+    justify-content: space-between;
+}
+.footerLeft p{
+    font-size: 18px;
+    font-weight:400;
+    color:#757575;
+    line-height:30px;
+    width:300px;
+
+}
+.footerItem h4{
+    font-size:35px;
+    font-weight:700px;
+    color:#181818;
+
+}
+.footerItem p{
+    font-size: 18px;
+    font-weight:400;
+    color:#757575;
+    line-height:30px;
+
+}
+/* footer end */
